@@ -28,8 +28,8 @@ A CodePen-style online code playground built with React. Write HTML, CSS, and Ja
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/Mahakal011/react-codepen-clone.git
-cd react-codepen-clone
+git clone https://github.com/Mahakal011/Code-playground.git
+cd Code-playground
 
 # 2. Install dependencies
 npm install
@@ -52,7 +52,7 @@ The app runs at **http://localhost:3000** and reloads automatically when you edi
 ## Project Structure
 
 ```
-react-codepen-clone/
+Code-playground/
 ├── public/
 │   └── index.html          # HTML template with #root mount point
 ├── src/
